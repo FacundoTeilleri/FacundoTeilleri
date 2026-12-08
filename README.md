@@ -18,7 +18,7 @@
 
 Soy desarrollador web certificado y trabajo con el ciclo completo de una aplicación: **interfaz con HTML, CSS y JavaScript, lógica del lado del servidor con PHP y Python, bases de datos relacionales con SQL, y el servidor Linux donde todo corre**.
 
-Desarrollo páginas web dinámicas, aplicaciones de escritorio y aplicaciones móviles con **Flet**, y publico cada proyecto en GitHub. Además me certifiqué en **Administración de Servidores Linux**, así que entiendo cómo se despliega y se mantiene lo que se programa.
+Desarrollo páginas web dinámicas, aplicaciones de escritorio y aplicaciones móviles con **Flet**, y publico cada proyecto en GitHub. Estoy certificado en **Administración de Servidores Linux**, **Bases de Datos** y **Python Avanzado para Ciencia de Datos**, así que entiendo cómo se despliega lo que se programa y cómo sacarle valor a los datos.
 
 Vengo de trabajos operativos donde aprendí a **cumplir plazos, trabajar en equipo y ser responsable**. Hoy ese compromiso lo pongo en el código y busco mi **primera oportunidad como Desarrollador Junior o Trainee**.
 
@@ -31,7 +31,8 @@ Uso IA como herramienta para programar, depurar y documentar, pero reviso y enti
 - ✅ **Web dinámica**: HTML, CSS y JavaScript conectados a PHP y a bases de datos relacionales.
 - ✅ **Apps de escritorio y móviles**: Python con Tkinter y Flet.
 - ✅ **Integración con APIs**: app conectada a la API REST de Google Calendar.
-- ✅ **Bases de datos**: diseño y consultas con MySQL y SQLite, administración con phpMyAdmin.
+- ✅ **Bases de datos**: certificado, con diseño y consultas en MySQL y SQLite, y administración con phpMyAdmin.
+- ✅ **Python para ciencia de datos**: certificado en Python avanzado aplicado al análisis de datos.
 - ✅ **Linux y servidores**: certificado en administración de servidores, con base en redes y Bash.
 - ✅ **Cultura de trabajo**: responsabilidad, puntualidad y ganas de aprender rápido.
 - ✅ **Disponibilidad inmediata**.
@@ -83,16 +84,18 @@ Si publicás demos con GitHub Pages, agregá un link "Ver demo" en cada fila.
 
 ## 🎓 Certificaciones
 
+- 🐍 **Python Avanzado para Ciencia de Datos**
+- 🗄️ **Bases de Datos**
 - 🐧 **Administración de Servidores Linux**
 - 💻 **Desarrollador Web**
 
 <br/>
 
+<!--
+Si querés mostrar qué estás aprendiendo ahora, agregá esta sección antes de "Hablemos":
 ## 📖 Estudiando ahora
-
-`Python avanzado` · `Ciencia de datos` · `Bases de datos`
-
-<br/>
+`Tema 1` · `Tema 2` · `Tema 3`
+-->
 
 ## 📫 Hablemos
 
