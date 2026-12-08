@@ -14,7 +14,7 @@
 
 ## 👋 Sobre mí
 
-Soy desarrollador web junior en Buenos Aires. Construyo aplicaciones de escritorio y páginas web con **Python, JavaScript y SQL**, y publico cada proyecto en GitHub.
+Soy desarrollador web con certificado. Construyo aplicaciones de escritorio y páginas web con **Python, JavaScript y SQL**, y publico cada proyecto en GitHub.
 
 Vengo de trabajos operativos donde aprendí a **cumplir plazos, trabajar en equipo y ser responsable**. Hoy ese mismo compromiso lo pongo en el código: estudio todos los días y busco mi **primera oportunidad como Desarrollador Junior o Trainee**.
 
@@ -29,6 +29,7 @@ Uso IA como herramienta para programar, depurar y documentar, pero reviso y enti
 - ✅ **Bases de datos**: diseño y consultas con SQLite y MySQL.
 - ✅ **Cultura de trabajo**: responsabilidad, puntualidad y ganas de aprender rápido.
 - ✅ **Disponibilidad inmediata**.
+- ✅ **Uso de PHP y conexión a base de datos relacionales**
 
 <br/>
 
