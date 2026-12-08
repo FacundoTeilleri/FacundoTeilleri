@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,100:0A66C2&height=200&section=header&text=Facundo%20Teilleri&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20Junior%20%C2%B7%20Python%20%C2%B7%20JavaScript%20%C2%B7%20SQL&descAlignY=60&descSize=18&descColor=E6F7F1" width="100%" alt="Facundo Teilleri - Desarrollador Web Junior"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,100:0A66C2&height=220&section=header&text=Facundo%20Teilleri&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Desarrollo%20Web%20%C2%B7%20Apps%20%C2%B7%20Bases%20de%20Datos%20%C2%B7%20Servidores%20Linux&descAlignY=58&descSize=19&descColor=E6F7F1" width="100%" alt="Facundo Teilleri - Desarrollo Web, Apps y Servidores Linux"/>
+
+### Del servidor a la pantalla: construyo software que funciona.
 
 ![Disponibilidad](https://img.shields.io/badge/DISPONIBILIDAD-INMEDIATA-00C389?style=for-the-badge&labelColor=0A1F44)
 ![Busco](https://img.shields.io/badge/BUSCO-JUNIOR_/_TRAINEE-0A66C2?style=for-the-badge&labelColor=0A1F44)
@@ -14,9 +16,11 @@
 
 ## 👋 Sobre mí
 
-Soy desarrollador web con certificado. Construyo aplicaciones de escritorio y páginas web con **Python, JavaScript y SQL**, y publico cada proyecto en GitHub.
+Soy desarrollador web certificado y trabajo con el ciclo completo de una aplicación: **interfaz con HTML, CSS y JavaScript, lógica del lado del servidor con PHP y Python, bases de datos relacionales con SQL, y el servidor Linux donde todo corre**.
 
-Vengo de trabajos operativos donde aprendí a **cumplir plazos, trabajar en equipo y ser responsable**. Hoy ese mismo compromiso lo pongo en el código: estudio todos los días y busco mi **primera oportunidad como Desarrollador Junior o Trainee**.
+Desarrollo páginas web dinámicas, aplicaciones de escritorio y aplicaciones móviles con **Flet**, y publico cada proyecto en GitHub. Además me certifiqué en **Administración de Servidores Linux**, así que entiendo cómo se despliega y se mantiene lo que se programa.
+
+Vengo de trabajos operativos donde aprendí a **cumplir plazos, trabajar en equipo y ser responsable**. Hoy ese compromiso lo pongo en el código y busco mi **primera oportunidad como Desarrollador Junior o Trainee**.
 
 Uso IA como herramienta para programar, depurar y documentar, pero reviso y entiendo cada línea que entra a mis proyectos.
 
@@ -24,12 +28,13 @@ Uso IA como herramienta para programar, depurar y documentar, pero reviso y enti
 
 ## 🎯 Qué puedo aportar a tu equipo
 
-- ✅ **Código funcional y publicado**: proyectos reales, no solo ejercicios.
+- ✅ **Web dinámica**: HTML, CSS y JavaScript conectados a PHP y a bases de datos relacionales.
+- ✅ **Apps de escritorio y móviles**: Python con Tkinter y Flet.
 - ✅ **Integración con APIs**: app conectada a la API REST de Google Calendar.
-- ✅ **Bases de datos**: diseño y consultas con SQLite y MySQL.
+- ✅ **Bases de datos**: diseño y consultas con MySQL y SQLite, administración con phpMyAdmin.
+- ✅ **Linux y servidores**: certificado en administración de servidores, con base en redes y Bash.
 - ✅ **Cultura de trabajo**: responsabilidad, puntualidad y ganas de aprender rápido.
 - ✅ **Disponibilidad inmediata**.
-- ✅ **Uso de PHP y conexión a base de datos relacionales**
 
 <br/>
 
@@ -45,6 +50,11 @@ Uso IA como herramienta para programar, depurar y documentar, pero reviso y enti
 <!--
 Cuando subas los repos de logística y remeras, poné el link así:
 | 🚚 [**Presupuestos para logística**](https://github.com/FacundoTeilleri/NOMBRE-DEL-REPO) | ...
+
+Cuando subas un proyecto con PHP + MySQL o una app hecha con Flet, agregá una fila así:
+| 🐘 [**Nombre del proyecto**](https://github.com/FacundoTeilleri/NOMBRE-DEL-REPO) | Qué hace. | `PHP` `MySQL` `HTML` |
+| 📱 [**Nombre de la app**](https://github.com/FacundoTeilleri/NOMBRE-DEL-REPO) | Qué hace. | `Python` `Flet` |
+
 Si publicás demos con GitHub Pages, agregá un link "Ver demo" en cada fila.
 -->
 
@@ -54,7 +64,7 @@ Si publicás demos con GitHub Pages, agregá un link "Ver demo" en cada fila.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,sqlite,linux,bash,git,github&theme=dark&perline=10" alt="Tecnologías" />
+<img src="https://skillicons.dev/icons?i=python,php,js,html,css,mysql,sqlite,linux,bash,git,github&theme=dark&perline=11" alt="Tecnologías" />
 
 </div>
 
@@ -62,17 +72,25 @@ Si publicás demos con GitHub Pages, agregá un link "Ver demo" en cada fila.
 
 | | |
 |---|---|
-| **Lenguajes** | `Python` `JavaScript` `SQL` |
+| **Lenguajes** | `Python` `PHP` `JavaScript` `SQL` |
 | **Web** | `HTML5` `CSS3` `SweetAlert2` |
-| **Bases de datos** | `MySQL` `SQLite` `PHPMyAdmin` |
-| **APIs y apps** | `Flet` `Tkinter` |
-| **Sistemas y herramientas** | `Linux` `Bash` `Git` `GitHub` `Redes` |
+| **Bases de datos** | `MySQL` `SQLite` `phpMyAdmin` |
+| **Apps** | `Flet` (móvil) `Tkinter` (escritorio) `API REST` |
+| **Sistemas y redes** | `Linux` `Servidores` `Bash` `Redes` |
+| **Herramientas** | `Git` `GitHub` |
+
+<br/>
+
+## 🎓 Certificaciones
+
+- 🐧 **Administración de Servidores Linux**
+- 💻 **Desarrollador Web**
 
 <br/>
 
 ## 📖 Estudiando ahora
 
-`Python avanzado` · `Bases de datos` · `Ciencia de datos` · `Servidores Linux`
+`Python avanzado` · `Ciencia de datos` · `Bases de datos`
 
 <br/>
 
