@@ -64,7 +64,7 @@ Si publicás demos con GitHub Pages, agregá un link "Ver demo" en cada fila.
 |---|---|
 | **Lenguajes** | `Python` `JavaScript` `SQL` |
 | **Web** | `HTML5` `CSS3` `SweetAlert2` |
-| **Bases de datos** | `MySQL` `SQLite` |
+| **Bases de datos** | `MySQL` `SQLite` `PHPMyAdmin` |
 | **APIs y apps** | `API REST` `Tkinter` |
 | **Sistemas y herramientas** | `Linux` `Bash` `Git` `GitHub` |
 
